@@ -1,0 +1,14 @@
+<!-- UNITY CODE ASSIST INSTRUCTIONS START -->
+- Project name: UI_Project
+- Unity version: Unity 6000.3.5f2
+- Active scene:
+  - Name: MainScene
+  - Tags:
+    - Untagged, Respawn, Finish, EditorOnly, MainCamera, Player, GameController
+  - Layers:
+    - Default, TransparentFX, Ignore Raycast, Water, UI
+- Active game object:
+  - Name: Collections
+  - Tag: Untagged
+  - Layer: UI
+<!-- UNITY CODE ASSIST INSTRUCTIONS END -->
